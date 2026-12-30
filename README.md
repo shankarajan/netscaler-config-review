@@ -54,17 +54,9 @@ Compare it with `examples/better.conf`, the same setup after the fixes.
 
 ![Workflow from a NetScaler appliance, through a saved configuration and a review, to fixes](docs/architecture.svg)
 
-```mermaid
-flowchart LR
-    A[NetScaler<br/>saved ns.conf] --> C[Remove what you<br/>do not need to share]
-    C --> R[Review offline]
-    R --> H[High: fix now]
-    R --> M[Medium: plan it]
-    H --> T[Test on the secondary node]
-    M --> T
-    T --> F[Fail over and check]
-    F --> R
-```
+Open and edit in draw.io: [architecture](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fnetscaler-config-review%2Fmain%2Fdocs%2Farchitecture.drawio) · [workflow](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fnetscaler-config-review%2Fmain%2Fdocs%2Fworkflow.drawio)
+
+![The review cycle, as a flowchart](docs/workflow.svg)
 
 ## What it checks
 
@@ -120,7 +112,7 @@ netscaler-config-review/
 │   └── __main__.py     the command line
 ├── examples/           one weak and one better configuration
 ├── tests/test_netscaler.py
-├── docs/architecture.svg
+├── docs/               diagrams, as images and editable draw.io files
 └── LICENSE
 ```
 
@@ -147,4 +139,4 @@ Issues and pull requests are welcome. **Never attach a real configuration.** If 
 
 ## License and trademarks
 
-[MIT](LICENSE). This is an independent project, not affiliated with or endorsed by Citrix, NetScaler or Cloud Software Group. Product names are trademarks of their owners.
+[MIT](LICENSE). This is an independent project, not affiliated with or endorsed by Citrix, NetScaler or Cloud Software Group. Diagrams were made with draw.io. Product names and icons belong to their owners.
